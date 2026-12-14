@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function signed(){return request.auth != null;}
+  function member(data){return signed() && (data.customerId == request.auth.uid || data.workerId == request.auth.uid);}
+  match /users/{uid} {allow read: if signed() && request.auth.uid == uid; allow write: if false;}
+  match /workers/{uid} {allow read: if signed() && request.auth.uid == uid; allow write: if false;}
+  match /bookings/{bid} {
+    allow read: if member(resource.data); allow write: if false;
+    match /messages/{mid} {allow read: if member(get(/databases/$(database)/documents/bookings/$(bid)).data); allow write: if false;}
+  }
+  match /{document=**} {allow read, write: if false;}
+ }
+}

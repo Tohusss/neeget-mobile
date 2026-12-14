@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1038486816063",
+    "project_id": "neeget-d9ad6",
+    "storage_bucket": "neeget-d9ad6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038486816063:android:cb1cfec1958362722bbf8a",
+        "android_client_info": {
+          "package_name": "com.neeget.neeget_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzhakFH1DHBeAzOtGkljBP_-nyLstt4wA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
