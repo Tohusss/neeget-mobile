@@ -3,7 +3,7 @@
 Flutter Android/iOS source, NestJS API, Firebase Authentication (email/password), Cloud Firestore and Redis. No admin UI. Based on the previous Marketplace & Chat Fix booking lifecycle and navy/teal tokens. This is a new application, not an automatic migration of SQLite accounts or data. No real identity documents or payment credentials are collected in this release.
 
 ## 1. Prerequisites (Windows)
-Install Flutter stable (3.32+), Android Studio + Android SDK and an emulator with Google Play APIs, Node.js 22+, Docker Desktop and Git. Run `flutter doctor` and `flutter doctor --android-licenses`. iOS compilation requires macOS/Xcode. From the ZIP root:
+Install Flutter stable (3.47+), Android Studio + Android SDK and an emulator with Google Play APIs, Node.js 24.12+, Docker Desktop and Git. Run `flutter doctor` and `flutter doctor --android-licenses`. iOS compilation requires macOS/Xcode. From the ZIP root:
 
 ```powershell
 npm install -g firebase-tools
