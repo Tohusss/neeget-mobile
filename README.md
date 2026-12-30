@@ -1,5 +1,7 @@
 # Neeget Mobile
 
+[![CI](https://github.com/Tohusss/neeget-mobile/actions/workflows/ci.yml/badge.svg)](https://github.com/Tohusss/neeget-mobile/actions/workflows/ci.yml)
+
 A Flutter app for the Neeget service marketplace. Customers find and book nearby workers, and workers manage their jobs. It is backed by a NestJS API, Firebase and Redis.
 
 ## Features
@@ -34,7 +36,7 @@ Firestore rules block all direct writes from the app. The API checks the user's 
 
 ## Getting started
 
-You need Flutter 3.32+, Node.js 22+, Docker and a Firebase project.
+You need Flutter 3.47+, Node.js 24.12+, Docker and a Firebase project.
 
 ```powershell
 git clone https://github.com/Tohusss/neeget-mobile.git
@@ -62,7 +64,12 @@ Firebase, Google Maps and emulator setup is in [docs/SETUP.md](docs/SETUP.md).
 ```powershell
 cd backend
 npm test
+
+cd ../mobile
+flutter test
 ```
+
+CI runs both test suites and `flutter analyze` on every push to `main` and every pull request.
 
 ## Project status
 
